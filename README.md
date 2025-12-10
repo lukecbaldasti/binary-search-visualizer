@@ -126,3 +126,10 @@ Result: With autosort off, instructed user to turn it on or sort list themselves
 - Optionally enter a guess in the guess box below the latter two
 - Under the guess box, select whether or not you want to auto sort the list
 - Hit 'Run Binary Search' and observe results
+
+## Hugging Space link:
+https://huggingface.co/spaces/lukebaldastiqueensu/binary-search-visualizer
+
+## Author & Acknowledgements
+Luke Baldasti
+ChatGPT 5.1 was used here to assist particularly with UI development and sound setup.
